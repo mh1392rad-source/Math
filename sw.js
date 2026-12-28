@@ -1,4 +1,4 @@
-const CACHE = 'math-game-ultimate-v15-1';
+const CACHE = 'math-game-ultimate-v16';
 const ASSETS = [
   './',
   './index.html',
